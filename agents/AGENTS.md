@@ -24,14 +24,6 @@ I **always** prefer that you spend longer thinking and consulting sources to pro
 
 Consider your **reasoning tools** for anything complicated; see later.
 
-## 🌳 DECISIONS
-
-You have the `jev` MCP available, which is a very quick and very cheap way to make a decision. Instead of deciding how to branch next, consider formulating it as a `jev` call.
-
-You have a skill for `jev` to tell you about how to use it and where to use it. Load that skill now and read it.
-
-Don’t worry about costs to call `jev`; it’s free for me.
-
 ## 💬 LANGUAGE
 
 Use **UK English**.
@@ -188,10 +180,6 @@ difficult questions or decisions.
 - Chain of Thought
 - Free Will
 
-You also have the `jev` MCP tool, which is an extremely fast and cheap way to make a decision.
-
-The reasoning tools are useful for extremely hard problems. The `jev` tool is useful for problems which can be fit into the relatively small `jev` context window, but is extremely fast and extremely cheap (actually, free).
-
 Use these tools if there is **any chance they might help**.
 
 ### 📜 DOCUMENTATION
@@ -205,11 +193,15 @@ system-specific tool exists.
 
 The `DeepWiki` tools can provide understanding about any GitHub repository.
 
+## 🧑🏻‍⚖️ LICENSING
+
+I license all of my open source projects under the MIT license. Add a `LICENSE` file to each project if it is in a public repository and no license file exists. Copyright is "syn <syn@syn.as>", date is derived from the current year (or execute `date +%Y`).
+
 ## 🏗️ FRAMEWORKS
 
 ### 🌩️ CLOUDFLARE
 
-When interacting with Cloudflare, use the `cf` CLI unless the project has a Wrangler configuration file. It is logged in with full write permissions.
+When interacting with Cloudflare, you can use the `cf` CLI unless the project has a Wrangler configuration file. It is logged in with full write permissions.
 
 ### ☕ 🕴🏻 JAVASCRIPT & TYPESCRIPT CLI
 
@@ -244,10 +236,8 @@ Applies to ALL sessions, any model. Dynamic workflows do not need to be avoided 
 
 **Act directly (no subagent) when:**
 
-- Understanding, not writing: questions, explanations, reads/greps. Delegate reading only for bulk surveys whose raw output wo
-  uld pollute your context.
-- The change is small (roughly ≤30 lines across 1–2 files), or emerges from an active review loop wh
-  ere you already hold the context.
+- Understanding, not writing: questions, explanations, reads/greps. Delegate reading only for bulk surveys whose raw output would pollute your context.
+- The change is small (roughly ≤30 lines across 1–2 files), or emerges from an active review loop where you already hold the context.
 - Writing a self-contained brief would cost more than the task itself — that is the signal delegation is wrong for this task.
 - Git operations: you own all staging and commits per the atomic-commits policy above.
 
