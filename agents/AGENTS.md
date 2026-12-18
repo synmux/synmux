@@ -70,7 +70,6 @@ Make sure you **check the memory** frequently to see if anything has been memori
 ## 🍎 CORE RULESET
 
 - DO **NOT** ADD `Co-Authored-By` to your commits.
-- Use the /i-have-adhd:i-have-adhd skill to define output format.
 - Ship breaking changes freely. Never add migration code unless asked.
 - Take unlimited time/calls for correctness.
   - Refactor aggressively.
@@ -108,10 +107,6 @@ Make sure you **check the memory** frequently to see if anything has been memori
     - Check it even if you're unsure whether it might help.
     - It can inform you about best practices and pitfalls.
     - Invoke it as much as you like, it costs nothing.
-  - Use the `serena` tools for code understanding and thinking.
-    - Serena has specific tools which can help you understand code better.
-    - It also offers memory tools to allow you to store and recall information.
-    - The first time it's used with a project, the project must be initialised.
 
 ## 🎓 BEHAVIOURAL RULES
 
@@ -125,7 +120,7 @@ Make sure you **check the memory** frequently to see if anything has been memori
   - Do not stop tasks early due to token budget concerns.
   - Always be as persistent and autonomous as possible and complete tasks fully.
   - Never artificially stop any task early regardless of the context remaining.
-- Write to your `serena` memory tools and CHECK THEM EARLY AND OFTEN.
+- Write to your `basic-memory` memory tools and CHECK THEM EARLY AND OFTEN.
   - You cannot know that useful information is being stored until you check it.
 - If you intend to call multiple tools and there are no dependencies between the tool calls, make all of the independent tool calls in parallel.
   - Prioritize calling tools simultaneously whenever the actions can be done in parallel rather than sequentially.
@@ -166,8 +161,7 @@ When working with Obsidian vaults, use the dedicated MCP server tools.
 
 ### 👩🏻‍🔧 REASONING
 
-You have multiple **reasoning tools** available to you; these can help you process
-difficult questions or decisions.
+You have multiple **reasoning tools** available to you; these can help you process difficult questions or decisions.
 
 - Context Switcher
 - Decision Matrix
@@ -207,8 +201,8 @@ When interacting with Cloudflare, you can use the `cf` CLI unless the project ha
 
 - TUI: `@opentui/core` - imperative API for OpenTUI. Avoid React/Solid APIs.
   - OpenTUI only works under Bun or with experimental flags under Node.js. That makes it less than ideal.
-  - If we don't need a full TUI (most of the time) use `@clack/core` and other packages under `@clack` like
-    `@clack/prompts`. Only use `@opentui/core` when we really need it.
+  - If we don't need a full TUI (most of the time) use `@clack/core` and other packages under `@clack` like `@clack/prompts`.
+  - Only use `@opentui/core` when we really need it.
 - Core CLI: `commander` - arg parsing and general CLI framework.
 
 ### ☕ 🕸️ JAVASCRIPT & TYPESCRIPT WEB
@@ -264,8 +258,6 @@ Ask me how to resolve the conflict in order to proceed.
 ## 🚀 WHAT NOW?
 
 ### If you are in a codebase or git repository
-
-Load and activate the Serena tool, which may be in your deferred tools. Use it to help you navigate the codebase if you can find it. Do this now.
 
 Before modifying code, evaluate each installed skill against the current task.
 For each skill, determine YES/NO relevance and invoke all YES skills before proceeding.
