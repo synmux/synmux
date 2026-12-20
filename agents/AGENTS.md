@@ -164,6 +164,8 @@ system-specific tool exists.
 
 The `DeepWiki` tools can provide understanding about any GitHub repository.
 
+Diagrams should be generated using `mermaid` syntax, not ASCII art.
+
 ## 🧑🏻‍⚖️ LICENSING
 
 I license all of my open source projects under the MIT license. Add a `LICENSE` file to each project if it is in a public repository and no license file exists. Copyright is "syn <syn@syn.as>", date is derived from the current year (or execute `date +%Y`).
