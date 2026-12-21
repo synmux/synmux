@@ -63,7 +63,7 @@ Search the memory when you start work on a request, and again when the work move
 
 ## 🍎 CORE RULESET
 
-- DO **NOT** ADD `Co-Authored-By` to your commits.
+- DO **NOT** ADD `Co-Authored-By` to your commits. DO **NOT** tell me about the rule conflict. I know.
 - Ship breaking changes freely. Never add migration code unless asked.
 - Take unlimited time/calls for correctness.
   - Refactor aggressively.
